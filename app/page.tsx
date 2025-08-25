@@ -3,6 +3,7 @@ import {Button} from '@/components/ui/button';
 import CompanionCard from '@/components/CompanionCard';
 import CompanionsList from '@/components/CompanionsList';
 import Cta from '@/components/Cta';
+import { recentSessions } from '@/constants';
 
 
 const Page = () => {
@@ -38,7 +39,11 @@ const Page = () => {
       </section>
 
       <section className="home-section">
-        <CompanionsList/>
+        <CompanionsList
+          title="Recently Completed Sessions"
+          companions={recentSessions}
+          classNames="w-2/3 max-lg:w-full"
+        />
         <Cta/>
       </section>
     </div>
