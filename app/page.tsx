@@ -1,5 +1,3 @@
-import React from 'react';
-import {Button} from '@/components/ui/button';
 import CompanionCard from '@/components/CompanionCard';
 import CompanionsList from '@/components/CompanionsList';
 import Cta from '@/components/Cta';
@@ -9,7 +7,7 @@ import { recentSessions } from '@/constants';
 const Page = () => {
   return (
     <div>
-      <h1>Popular Companions</h1>
+      <h1 className='mt-8'>Popular Companions</h1>
       <section className='home-section'>
         <CompanionCard
           id="123"

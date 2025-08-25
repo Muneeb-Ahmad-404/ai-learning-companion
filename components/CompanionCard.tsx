@@ -13,7 +13,7 @@ interface CompanionCardProps {
 const CompanionCard = ({id, name, topic, subject, duration, color}:
 CompanionCardProps) => {
   return (
-    <article className="companion-card" style={{backgroundColor: color }}>
+    <article className="companion-card my-7" style={{backgroundColor: color }}>
       <div className="flex justify-between items-center">
           <div className="subject-badge">{subject}</div>
           <button className="companion-bookmark">
@@ -27,7 +27,7 @@ CompanionCardProps) => {
         <Image src="/icons/clock.svg" alt="duration" width={13.5} height={13.5}/>
         <p className="text-sm">{duration} minutes</p>
       </div>
-      <Link href={`/companions${id}`} className="w-full">
+      <Link href={`/companions/${id}`} className="w-full">
         <button className="btn-primary w-full justify-center">
           Launch Lesson
         </button>
